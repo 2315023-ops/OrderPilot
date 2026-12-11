@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "customers": [
+    {
+      "fixture_id": "demo-customer-asha",
+      "name": "DEMO - Asha",
+      "phone": "555-0101",
+      "address": "12 Demo Market Road",
+      "preferred_language": "tanglish",
+      "notes": "DEMO DATA: synthetic customer fixture for local presentations."
+    },
+    {
+      "fixture_id": "demo-customer-kumar",
+      "name": "DEMO - Kumar",
+      "phone": "555-0102",
+      "address": "24 Demo Garden Lane",
+      "preferred_language": "ta",
+      "notes": "DEMO DATA: synthetic customer fixture for local presentations."
+    },
+    {
+      "fixture_id": "demo-customer-meena",
+      "name": "DEMO - Meena",
+      "phone": "555-0103",
+      "address": "8 Demo Lake Street",
+      "preferred_language": "en",
+      "notes": "DEMO DATA: synthetic customer fixture for local presentations."
+    }
+  ],
+  "products": [
+    {
+      "fixture_id": "demo-product-chocolate-cake",
+      "name": "chocolate cake",
+      "description": "DEMO DATA: synthetic presentation product. Not a real catalog item.",
+      "price": "6500.00",
+      "unit": "kg",
+      "is_active": true
+    },
+    {
+      "fixture_id": "demo-product-sourdough-bread",
+      "name": "sourdough bread",
+      "description": "DEMO DATA: synthetic presentation product. Not a real catalog item.",
+      "price": "180.00",
+      "unit": "piece",
+      "is_active": true
+    },
+    {
+      "fixture_id": "demo-product-mango-pickle",
+      "name": "mango pickle",
+      "description": "DEMO DATA: synthetic presentation product. Not a real catalog item.",
+      "price": "250.00",
+      "unit": "jar",
+      "is_active": true
+    }
+  ],
+  "orders": [
+    {
+      "fixture_id": "demo-order-1001",
+      "order_number": "DEMO-ORD-1001",
+      "customer_id": "demo-customer-asha",
+      "product_id": "demo-product-chocolate-cake",
+      "quantity": "0.5",
+      "unit": "kg",
+      "delivery_days_from_today": 2,
+      "delivery_time": "10:00",
+      "order_status": "confirmed"
+    },
+    {
+      "fixture_id": "demo-order-1002",
+      "order_number": "DEMO-ORD-1002",
+      "customer_id": "demo-customer-kumar",
+      "product_id": "demo-product-sourdough-bread",
+      "quantity": "2",
+      "unit": "piece",
+      "delivery_days_from_today": 1,
+      "delivery_time": "12:30",
+      "order_status": "new"
+    },
+    {
+      "fixture_id": "demo-order-1003",
+      "order_number": "DEMO-ORD-1003",
+      "customer_id": "demo-customer-meena",
+      "product_id": "demo-product-mango-pickle",
+      "quantity": "1",
+      "unit": "jar",
+      "delivery_days_from_today": 3,
+      "delivery_time": "15:00",
+      "order_status": "in_preparation"
+    }
+  ]
+}
